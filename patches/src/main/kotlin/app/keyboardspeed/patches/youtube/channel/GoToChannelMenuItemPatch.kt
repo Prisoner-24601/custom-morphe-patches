@@ -1,11 +1,11 @@
-package app.keyboardspeed.patches.youtube.history
+package app.keyboardspeed.patches.youtube.channel
 
 import app.keyboardspeed.patches.shared.Constants.COMPATIBILITY_YOUTUBE
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
 
-private const val EXTENSION_CLASS = "Lapp/keyboardspeed/extension/RemoveFromHistoryMenuItemPatch;"
+private const val EXTENSION_CLASS = "Lapp/keyboardspeed/extension/GoToChannelMenuItemPatch;"
 
 /**
  * The flyout menu utilities of the extension of the Morphe YouTube patches,
@@ -24,10 +24,10 @@ private const val MORPHE_PATCHES_MISSING =
         "such as 'Save to Watch later button'."
 
 @Suppress("unused")
-val removeFromHistoryMenuItemPatch = bytecodePatch(
-    name = "Remove from watch history menu item",
-    description = "Adds a 'Remove from watch history' item to the menu of videos in feeds and lists, " +
-        "such as the Home feed, which removes the video from the watch history of the account. " +
+val goToChannelMenuItemPatch = bytecodePatch(
+    name = "Go to channel menu item",
+    description = "Adds a 'Go to channel' item to the menu of videos in feeds and lists, such as the Home feed, " +
+        "the watch history and playlists, which opens the channel of the video. " +
         "Apply together with the Morphe YouTube patches.",
     default = true,
 ) {

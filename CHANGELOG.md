@@ -1,3 +1,9 @@
+## [1.17.0](https://github.com/Prisoner-24601/custom-morphe-patches/compare/v1.16.1...v1.17.0) (2026-12-19)
+
+### ✨ New Features
+
+* Keyboard shortcuts avoid the keys of the Morphe 2.7 Keyboard shortcuts patch ([59a0372](https://github.com/Prisoner-24601/custom-morphe-patches/commit/59a0372968299b666f471d4f1ca877ba5b4db070))
+
 ## [1.16.1](https://github.com/Prisoner-24601/custom-morphe-patches/compare/v1.16.0...v1.16.1) (2026-12-19)
 
 ### 🐛 Bug Fixes

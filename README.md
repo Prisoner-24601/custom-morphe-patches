@@ -176,7 +176,7 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.16.1](https://github.com/Prisoner-24601/custom-morphe-patches/releases/tag/v1.16.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;14 patches total
+> **[v1.17.0](https://github.com/Prisoner-24601/custom-morphe-patches/releases/tag/v1.17.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;14 patches total
 <details open>
 <summary>📦 YouTube&nbsp;&nbsp;•&nbsp;&nbsp;12 patches</summary>
 <br>
@@ -187,12 +187,12 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
 | [DeArrow original titles](#dearrow-original-titles) | Shows both the DeArrow title and the original title, instead of only the DeArrow title. Apply together with the Morphe YouTube patches, and turn on DeArrow titles in the Morphe settings. | • Separator<br>• Title order |
 | [Go to channel menu item](#go-to-channel-menu-item) | Adds a 'Go to channel' item to the menu of videos in feeds and lists, such as the Home feed, the watch history and playlists, which opens the channel of the video. Apply together with the Morphe YouTube patches. |  |
 | [Keyboard SponsorBlock skip shortcut](#keyboard-sponsorblock-skip-shortcut) | Makes a key of a hardware keyboard (Enter by default) press the skip button of SponsorBlock while it is shown or hidden with the player controls. Apply together with the SponsorBlock patch of the Morphe YouTube patches. | • Key |
-| [Keyboard comments shortcut](#keyboard-comments-shortcut) | Makes a key of a hardware keyboard (M by default) show and hide the comments of the video. Apply together with the Morphe YouTube patches 2.2 or newer, which this patch uses to show the comments. | • Key |
-| [Keyboard frame step shortcuts](#keyboard-frame-step-shortcuts) | Makes the , and . keys of a hardware keyboard pause the video and step one frame back and forward, like on the YouTube website. Holding a key repeats the step. | • Frame rate |
+| [Keyboard comments shortcut](#keyboard-comments-shortcut) | Makes a key of a hardware keyboard (Y by default) show and hide the comments of the video. Apply together with the Morphe YouTube patches 2.2 or newer, which this patch uses to show the comments. | • Key |
+| [Keyboard frame step shortcuts](#keyboard-frame-step-shortcuts) | Makes the [ and ] keys of a hardware keyboard pause the video and step one frame back and forward. Holding a key repeats the step. | • Frame rate |
 | [Keyboard fullscreen shortcut](#keyboard-fullscreen-shortcut) | Makes a key of a hardware keyboard (F by default) enter and exit fullscreen while a video is open. | • Key |
 | [Keyboard minimize shortcut](#keyboard-minimize-shortcut) | Makes a key of a hardware keyboard (Esc by default) minimize the open video to the miniplayer, also from fullscreen or with the comments open. | • Key |
 | [Keyboard speed shortcuts](#keyboard-speed-shortcuts) | Makes the - and = keys of a hardware keyboard decrease and increase the playback speed. Apply together with the Morphe YouTube patches, which this patch uses to change the speed. | • Speed step |
-| [Keyboard top comments shortcut](#keyboard-top-comments-shortcut) | Makes a key of a hardware keyboard (K by default) show the Top comments of the video, such as to leave the Timed comments, whose sort buttons are hard to get back to. Apply together with the Morphe YouTube patches 2.2 or newer. | • Key |
+| [Keyboard top comments shortcut](#keyboard-top-comments-shortcut) | Makes a key of a hardware keyboard (T by default) show the Top comments of the video, such as to leave the Timed comments, whose sort buttons are hard to get back to. Apply together with the Morphe YouTube patches 2.2 or newer. | • Key |
 | [Monitor caption size](#monitor-caption-size) | Sets the caption size by the screen the app is on: one size on the screen of the phone, another on a monitor, such as with Samsung DeX or a USB-C dock. Replaces the caption size setting of Morphe. | • Caption size on the phone<br>• Caption size on a monitor |
 | [Morphe UI size on monitors](#morphe-ui-size-on-monitors) | Fixes the size of the buttons and dialogs that the Morphe patches add, such as the search button of the comments, on a monitor such as with Samsung DeX, where they are otherwise much too big. |  |
 

@@ -4,11 +4,11 @@ Add-on YouTube and Reddit patches for use with [Morphe](https://morphe.software)
 
 - **Keyboard speed shortcuts**: the `-` and `=` keys of a hardware keyboard decrease and increase
   the playback speed, like `<` and `>` on the YouTube website.
-- **Keyboard comments shortcut**: the `M` key shows and hides the comments of the video.
+- **Keyboard comments shortcut**: the `Y` key shows and hides the comments of the video.
 - **Keyboard fullscreen shortcut**: the `F` key enters and exits fullscreen.
 - **Keyboard minimize shortcut**: the `Esc` key minimizes the video to the miniplayer.
-- **Keyboard frame step shortcuts**: the `,` and `.` keys step the video one frame back and forward.
-- **Keyboard top comments shortcut**: the `K` key shows the Top comments, such as to leave the Timed comments.
+- **Keyboard frame step shortcuts**: the `[` and `]` keys step the video one frame back and forward.
+- **Keyboard top comments shortcut**: the `T` key shows the Top comments, such as to leave the Timed comments.
 - **Keyboard SponsorBlock skip shortcut**: the `Enter` key presses the SponsorBlock skip button.
 - **DeArrow original titles**: videos with a DeArrow title show both the DeArrow title and the
   original title, such as `Clear, descriptive title | YOU WON'T BELIEVE WHAT HAPPENED`.
@@ -44,12 +44,15 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
 
 ### Keyboard comments, fullscreen and minimize shortcuts
 
-- `M` shows the comments panel of the open video. If a panel is open, such as the comments
-  or the description, `M` closes it with the close button of the panel.
+- `Y` shows the comments panel of the open video. If a panel is open, such as the comments
+  or the description, `Y` closes it with the close button of the panel.
   `F` enters fullscreen, and exits it in fullscreen.
   `Esc` minimizes the video to the miniplayer, also from fullscreen or with the comments open.
 - The key of each is its **Key** patch option: a single letter or digit, `Esc`, `Backspace` or `Tab`.
 - Like the speed keys, they only work while a video is open, and not while typing or with Ctrl/Alt/Meta.
+- Morphe Patches 2.7 and newer have their own **Keyboard shortcuts** patch, with the keys of the YouTube website
+  (turned on in Settings → Morphe → Keyboard shortcuts). It uses `K` (play and pause) and `M` (mute), so the
+  comments shortcuts of this bundle use `Y` and `T`. Both use `F` for fullscreen, which does the same either way.
   Without an open video, `Esc` keeps its usual action of going back.
 - The comments shortcut uses the command router of Morphe Patches 2.2 or newer.
   The fullscreen shortcut uses Morphe's fullscreen controller when **Exit fullscreen mode**,
@@ -58,21 +61,23 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
 
 ### Keyboard frame step shortcuts
 
-- `,` steps one frame back and `.` one frame forward, like on the YouTube website.
+- `[` steps one frame back and `]` one frame forward.
   The video is paused first.
-- Holding `.` plays the video at 0.25x until the key is released, then pauses again.
-  Holding `,` keeps stepping back, 4 frames a second.
+- Holding `]` plays the video at 0.25x until the key is released, then pauses again.
+  Holding `[` keeps stepping back, 4 frames a second.
 - The length of a frame comes from the video quality, such as 60 fps for 1080p60, and 30 fps
   if the quality has no frame rate. The **Frame rate** patch option sets a fixed frame rate instead.
-- `<` and `>` (with Shift) keep their default action.
+- `{` and `}` (with Shift) keep their default action. The YouTube website uses `,` and `.`, which the
+  Keyboard shortcuts patch of the Morphe YouTube patches (2.7 and newer) uses for frame steps too, so this
+  bundle uses other keys.
 
 ### Keyboard top comments shortcut
 
-- `K` shows the **Top** comments of the open video, with the sort buttons (Top, Timed, Newest).
+- `T` shows the **Top** comments of the open video, with the sort buttons (Top, Timed, Newest).
 - Made for the **Timed** comments, which have no sort buttons: they are replaced by a message at the top of
   the list, and the list follows the video, so the message is hard to scroll back to.
-- If a Top button is shown, `K` presses it. Otherwise it closes the comments and opens them again as new,
-  which shows the Top comments, as when the comments are first opened. If the comments are closed, `K` opens
+- If a Top button is shown, `T` presses it. Otherwise it closes the comments and opens them again as new,
+  which shows the Top comments, as when the comments are first opened. If the comments are closed, `T` opens
   them on Top.
 - The key is its **Key** patch option. Like the other shortcuts, it only works while a video is open.
 

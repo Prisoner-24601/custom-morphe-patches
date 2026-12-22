@@ -20,6 +20,7 @@ Add-on YouTube and Reddit patches for use with [Morphe](https://morphe.software)
   Samsung DeX or a USB-C dock, without changing any setting when docking.
 - **Morphe UI size on monitors**: the buttons and dialogs that Morphe adds, such as the search button of the
   comments, have the right size on a monitor instead of being much too big.
+- **Fix downloads**: fixes downloads of Morphe Patches 2.6 that get stuck at 0%.
 - **Mouse and arrow key swipes** (Reddit): dragging with a mouse swipes like a finger, such as between
   the images of a post, and the left and right arrow keys move one image at a time.
 
@@ -152,6 +153,16 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
   from the phone to a monitor, such as with Samsung DeX, they stayed sized for the phone, so they were two
   to three times too big on the monitor.
 - With this patch, these sizes follow the screen the app is on, the same as the rest of the app.
+
+### Fix downloads
+
+- For the **Download in-app** and **Export to documents** download modes of the Morphe YouTube patches. The
+  **External downloader** mode doesn't use it.
+- To download a video, Morphe asks YouTube for it as another device. Morphe Patches 2.6 asks as Apple visionOS
+  first, but YouTube can refuse all but about the first minute of the video to it, and the download then stays
+  at 0%. This patch skips visionOS and asks as a TV first, the same as Morphe Patches 2.7.
+- The TV gets no video title, so the title of exported videos is looked up separately.
+- Not needed with Morphe Patches 2.7 and newer.
 
 ### Mouse and arrow key swipes
 

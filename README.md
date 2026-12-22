@@ -187,15 +187,16 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.17.0](https://github.com/Prisoner-24601/custom-morphe-patches/releases/tag/v1.17.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;14 patches total
+> **[v1.18.0](https://github.com/Prisoner-24601/custom-morphe-patches/releases/tag/v1.18.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;15 patches total
 <details open>
-<summary>📦 YouTube&nbsp;&nbsp;•&nbsp;&nbsp;12 patches</summary>
+<summary>📦 YouTube&nbsp;&nbsp;•&nbsp;&nbsp;13 patches</summary>
 <br>
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Comments menu item](#comments-menu-item) | Adds a Comments item to the menu of videos in feeds and lists, such as the Home feed, the watch history and playlists, which opens the comments of the video without playing it. Apply together with the Morphe YouTube patches. |  |
 | [DeArrow original titles](#dearrow-original-titles) | Shows both the DeArrow title and the original title, instead of only the DeArrow title. Apply together with the Morphe YouTube patches, and turn on DeArrow titles in the Morphe settings. | • Separator<br>• Title order |
+| [Fix downloads](#fix-downloads) | Fixes the 'Download in-app' and 'Export to documents' downloads of Morphe Patches 2.6, which can get stuck at 0% for videos longer than about a minute. Not needed with Morphe Patches 2.7 and newer, which have the same fix. Apply together with the Morphe YouTube patches. |  |
 | [Go to channel menu item](#go-to-channel-menu-item) | Adds a 'Go to channel' item to the menu of videos in feeds and lists, such as the Home feed, the watch history and playlists, which opens the channel of the video. Apply together with the Morphe YouTube patches. |  |
 | [Keyboard SponsorBlock skip shortcut](#keyboard-sponsorblock-skip-shortcut) | Makes a key of a hardware keyboard (Enter by default) press the skip button of SponsorBlock while it is shown or hidden with the player controls. Apply together with the SponsorBlock patch of the Morphe YouTube patches. | • Key |
 | [Keyboard comments shortcut](#keyboard-comments-shortcut) | Makes a key of a hardware keyboard (Y by default) show and hide the comments of the video. Apply together with the Morphe YouTube patches 2.2 or newer, which this patch uses to show the comments. | • Key |

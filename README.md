@@ -5,7 +5,6 @@ Add-on YouTube and Reddit patches for use with [Morphe](https://morphe.software)
 - **Keyboard speed shortcuts**: the `-` and `=` keys of a hardware keyboard decrease and increase
   the playback speed, like `<` and `>` on the YouTube website.
 - **Keyboard comments shortcut**: the `Y` key shows and hides the comments of the video.
-- **Keyboard fullscreen shortcut**: the `F` key enters and exits fullscreen.
 - **Keyboard minimize shortcut**: the `Esc` key minimizes the video to the miniplayer.
 - **Keyboard frame step shortcuts**: the `[` and `]` keys step the video one frame back and forward.
 - **Keyboard top comments shortcut**: the `T` key shows the Top comments, such as to leave the Timed comments.
@@ -20,7 +19,6 @@ Add-on YouTube and Reddit patches for use with [Morphe](https://morphe.software)
   Samsung DeX or a USB-C dock, without changing any setting when docking.
 - **Morphe UI size on monitors**: the buttons and dialogs that Morphe adds, such as the search button of the
   comments, have the right size on a monitor instead of being much too big.
-- **Fix downloads**: fixes downloads of Morphe Patches 2.6 that get stuck at 0%.
 - **Mouse and arrow key swipes** (Reddit): dragging with a mouse swipes like a finger, such as between
   the images of a post, and the left and right arrow keys move one image at a time.
 
@@ -43,22 +41,19 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
   are left alone.
 - The step is the **Speed step** patch option: 0.05x, 0.10x, 0.25x or 0.50x.
 
-### Keyboard comments, fullscreen and minimize shortcuts
+### Keyboard comments and minimize shortcuts
 
 - `Y` shows the comments panel of the open video. If a panel is open, such as the comments
   or the description, `Y` closes it with the close button of the panel.
-  `F` enters fullscreen, and exits it in fullscreen.
   `Esc` minimizes the video to the miniplayer, also from fullscreen or with the comments open.
 - The key of each is its **Key** patch option: a single letter or digit, `Esc`, `Backspace` or `Tab`.
 - Like the speed keys, they only work while a video is open, and not while typing or with Ctrl/Alt/Meta.
 - Morphe Patches 2.7 and newer have their own **Keyboard shortcuts** patch, with the keys of the YouTube website
   (turned on in Settings → Morphe → Keyboard shortcuts). It uses `K` (play and pause) and `M` (mute), so the
-  comments shortcuts of this bundle use `Y` and `T`. Both use `F` for fullscreen, which does the same either way.
-  Without an open video, `Esc` keeps its usual action of going back.
+  comments shortcuts of this bundle use `Y` and `T`. For fullscreen with `F`, use the Morphe patch: this bundle
+  no longer has a fullscreen shortcut.
+- Without an open video, `Esc` keeps its usual action of going back.
 - The comments shortcut uses the command router of Morphe Patches 2.2 or newer.
-  The fullscreen shortcut uses Morphe's fullscreen controller when **Exit fullscreen mode**,
-  **Open videos fullscreen** or **Open Shorts in regular player** is applied, and otherwise
-  taps the fullscreen button of the player.
 
 ### Keyboard frame step shortcuts
 
@@ -153,16 +148,6 @@ apply it **together with** the official "Morphe Patches" source, never on its ow
   from the phone to a monitor, such as with Samsung DeX, they stayed sized for the phone, so they were two
   to three times too big on the monitor.
 - With this patch, these sizes follow the screen the app is on, the same as the rest of the app.
-
-### Fix downloads
-
-- For the **Download in-app** and **Export to documents** download modes of the Morphe YouTube patches. The
-  **External downloader** mode doesn't use it.
-- To download a video, Morphe asks YouTube for it as another device. Morphe Patches 2.6 asks as Apple visionOS
-  first, but YouTube can refuse all but about the first minute of the video to it, and the download then stays
-  at 0%. This patch skips visionOS and asks as a TV first, the same as Morphe Patches 2.7.
-- The TV gets no video title, so the title of exported videos is looked up separately.
-- Not needed with Morphe Patches 2.7 and newer.
 
 ### Mouse and arrow key swipes
 
